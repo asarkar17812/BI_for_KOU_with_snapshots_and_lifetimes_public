@@ -1,0 +1,126 @@
+% Table 3: snapshots only (isotropic RWMH, then preconditioned ESS of V0 and eps)
+$10^2$ & 1.37 & 0.29 & 0.998 & 0.009 & 0.577 & 0.52 & 0 & 9124 & 5987 & 8652 & 7789 & 0.920 & 0.849 \\
+$10^3$ & 0.72 & 0.30 & 1.001 & 0.015 & 0.577 & 0.33 & 2 & 5254 & 10471 & 8217 & 7872 & 0.283 & 0.268 \\
+$10^4$ & 0.29 & 0.30 & 0.999 & 0.035 & 0.578 & 0.34 & 2 & 1212 & 12326 & 8102 & 8069 & 0.086 & 0.085 \\
+% Table 4: lifetimes added (isotropic RWMH; * = not converged, estimates not shown)
+10 & 0.721 & 0.313 & [0.135, 0.409] & 0.267 & -0.156 & 0.323 & -0.208 & 0.312 & 7659 & 1.001 & 20 \\
+30 & 0.539 & 0.201 & [0.156, 0.266] & 0.280 & -0.332 & 0.195 & -0.345 & 0.201 & 9505 & 1.001 & 20 \\
+100 & 0.441 & 0.117 & [0.101, 0.152] & 0.279 & -0.578 & 0.120 & -0.557 & 0.118 & 6417 & 1.002 & 20 \\
+300 & 0.507 & 0.090 & [0.084, 0.095] & 0.277 & -0.752 & 0.089 & -0.758 & 0.089 & 3073 & 1.004 & 20 \\
+1000 & 0.468 & 0.075 & [0.072, 0.079] & 0.284 & -0.906 & 0.074 & -0.905 & 0.075 & 945 & 1.013 & 18 \\
+$10^4$ & 0.496 & 0.068 & [0.061, 0.073] & 0.271 & -0.988 & 0.068 & -0.989 & -- & 112$^\ast$ & 1.075$^\ast$ & 0 \\
+% ---- convergence: data sets passing R-hat < 1.01 and bulk and tail ESS > 400, per setting
+% rwmh n100_m0: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0002, 1.0009]; min bulk ESS 5418, min tail ESS 5606; median bulk ESS V0 9124, eps 5987, median of min 5987; acceptance mean 0.29 range [0.27, 0.32]; step mean 1.37 range [1.092, 1.529]
+% rwmh n1000_m0: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0004, 1.0014]; min bulk ESS 4321, min tail ESS 6192; median bulk ESS V0 5254, eps 10471, median of min 5254; acceptance mean 0.30 range [0.27, 0.33]; step mean 0.72 range [0.588, 0.814]
+% rwmh n10000_m0: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0011, 1.0062]; min bulk ESS 984, min tail ESS 3258; median bulk ESS V0 1212, eps 12326, median of min 1212; acceptance mean 0.30 range [0.28, 0.31]; step mean 0.29 range [0.273, 0.311]
+% rwmh n1000_m10: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0003, 1.0012]; min bulk ESS 4925, min tail ESS 5717; median bulk ESS V0 7659, eps 9258, median of min 7389; acceptance mean 0.30 range [0.27, 0.32]; step mean 0.53 range [0.320, 0.674]
+% rwmh n1000_m30: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0002, 1.0010]; min bulk ESS 5337, min tail ESS 6287; median bulk ESS V0 9505, eps 6836, median of min 6836; acceptance mean 0.31 range [0.28, 0.32]; step mean 0.43 range [0.352, 0.514]
+% rwmh n1000_m100: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0003, 1.0021]; min bulk ESS 2835, min tail ESS 4265; median bulk ESS V0 6417, eps 3651, median of min 3651; acceptance mean 0.30 range [0.28, 0.31]; step mean 0.28 range [0.233, 0.383]
+% rwmh n1000_m300: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0009, 1.0037]; min bulk ESS 1483, min tail ESS 2234; median bulk ESS V0 3073, eps 2098, median of min 2098; acceptance mean 0.30 range [0.26, 0.32]; step mean 0.19 range [0.170, 0.214]
+% rwmh n1000_m1000: pass 18/20; R-hat >= 1.01 in 2, R-hat in [1.0018, 1.0132]; min bulk ESS 535, min tail ESS 711; median bulk ESS V0 945, eps 799, median of min 799; acceptance mean 0.30 range [0.27, 0.31]; step mean 0.11 range [0.102, 0.133]
+% rwmh n1000_m10000: pass 0/20; R-hat >= 1.01 in 20, R-hat in [1.0126, 1.0754]; min bulk ESS 68, min tail ESS 51; median bulk ESS V0 112, eps 110, median of min 110; acceptance mean 0.31 range [0.29, 0.37]; step mean 0.04 range [0.029, 0.040]
+% pre n100_m0: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0003, 1.0012]; min bulk ESS 6684, min tail ESS 7740; median bulk ESS V0 8652, eps 7789, median of min 7729; acceptance mean 0.31 range [0.28, 0.33]; step mean 1.93 range [1.421, 2.245]
+% pre n1000_m0: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0003, 1.0014]; min bulk ESS 6867, min tail ESS 7118; median bulk ESS V0 8217, eps 7872, median of min 7821; acceptance mean 0.31 range [0.29, 0.33]; step mean 1.90 range [1.599, 2.084]
+% pre n10000_m0: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0003, 1.0010]; min bulk ESS 7286, min tail ESS 8280; median bulk ESS V0 8102, eps 8069, median of min 7892; acceptance mean 0.30 range [0.28, 0.32]; step mean 1.92 range [1.790, 2.064]
+% pre n1000_m1000: pass 20/20; R-hat >= 1.01 in 0, R-hat in [1.0003, 1.0008]; min bulk ESS 7524, min tail ESS 9606; median bulk ESS V0 9361, eps 9136, median of min 9012; acceptance mean 0.30 range [0.27, 0.32]; step mean 1.99 range [1.808, 2.136]
+% pre n1000_m10000: pass 13/20; R-hat >= 1.01 in 5, R-hat in [1.0002, 2.0929]; min bulk ESS 5, min tail ESS 11; median bulk ESS V0 5491, eps 5056, median of min 5056; acceptance mean 0.58 range [0.38, 0.80]; step mean 0.81 range [0.033, 1.570]
+% rwmh Exp 1 converged settings ['n100_m0', 'n1000_m0', 'n10000_m0']: max R-hat 1.0062, min bulk ESS 984, min tail ESS 3258
+% rwmh Exp 2 converged settings ['n1000_m10', 'n1000_m30', 'n1000_m100', 'n1000_m300', 'n1000_m1000']: max R-hat 1.0132, min bulk ESS 535, min tail ESS 711
+% pre Exp 1 converged settings ['n100_m0', 'n1000_m0', 'n10000_m0']: max R-hat 1.0014, min bulk ESS 6684, min tail ESS 7118
+% pre Exp 2 converged settings ['n1000_m1000']: max R-hat 1.0008, min bulk ESS 7524, min tail ESS 9606
+% rwmh, settings up to n_tau = 300 (140 data sets): max R-hat 1.0062, min bulk ESS 984, min tail ESS 2234
+% rwmh n1000_m10000 (not converged): per-chain acceptance in [0.28, 0.38], 0 of 80 chains above 0.5; chains with mean eps > 4.9: []
+% pre n1000_m10000 (not converged): per-chain acceptance in [0.23, 0.97], 67 of 80 chains above 0.5; chains with mean eps > 4.9: [(8, 0), (8, 1)]
+% pre n1000_m10000 data sets failing: d0 (R-hat 1.011, min ESS 75, step 0.512), d3 (R-hat 1.018, min ESS 51, step 0.537), d4 (R-hat 1.009, min ESS 155, step 0.301), d7 (R-hat 1.020, min ESS 46, step 0.492), d8 (R-hat 2.093, min ESS 5, step 0.033), d11 (R-hat 1.010, min ESS 93, step 0.524), d18 (R-hat 1.005, min ESS 339, step 0.553)
+% ---- grid accuracy (200 x 200 against 400 x 400, all 9 settings; against 800 x 800 at n_tau = 1e4)
+% 200 vs 400: moments 1.61e-05, quantiles 1.12e-03, corr 4.04e-05, V0/Lambda quantiles 2.58e-03
+% 200 vs 800 (n_tau = 1e4): moments 4.56e-08, quantiles 4.44e-04, corr 3.97e-10, V0/Lambda quantiles 1.96e-03
+%   n1000_m300 200 vs 400: moments 1.3e-06, quantiles 4.0e-04
+%   n1000_m1000 200 vs 400: moments 1.7e-06, quantiles 4.0e-04
+%   n1000_m10000 200 vs 400: moments 3.6e-08, quantiles 4.5e-04
+% smallest moment MCSE over converged runs (both samplers): 4.89e-04 ('pre', 'n1000_m1000', 'V0', 'sd'); ratio to the largest 200-vs-400 moment change 30.3
+% 200-vs-400 quantile change / quantile MCSE over converged runs: max 0.83 ('rwmh', 'n10000_m0', 'eps', 'q05'), median 0.002
+% ---- Experiment 1
+% Exp 1, n=100: RWMH sd of V0 per data set in [0.573, 0.581], MCSE in [0.0023, 0.0026]; grid eps sd / (72/n)^1/2 = 1.085; pre acceptance 0.31
+% Exp 1, n=1000: RWMH sd of V0 per data set in [0.573, 0.584], MCSE in [0.0025, 0.0029]; grid eps sd / (72/n)^1/2 = 1.055; pre acceptance 0.31
+% Exp 1, n=10000: RWMH sd of V0 per data set in [0.567, 0.585], MCSE in [0.0040, 0.0045]; grid eps sd / (72/n)^1/2 = 1.014; pre acceptance 0.30
+% rwmh Exp 1 moment z (60 data sets): 240 values, |z|>2: 14 (0.058), in [-2,2] 0.942, in [-3,3] 1.000, mean 0.020, sd 1.001, max |z| 2.94
+% pre Exp 1 moment z (60 data sets): 240 values, |z|>2: 12 (0.050), in [-2,2] 0.950, in [-3,3] 1.000, mean 0.098, sd 1.031, max |z| 2.95
+% ---- Experiment 2 (grid, all 20 data sets per setting)
+% n_tau=10: grid sd V0 mean 0.3126 (se 0.0169), prediction 0.3233 (ratio 0.967), lifetime term alone 0.3162 (observed is -0.2 se above it), floor 0.0671 (ratio 4.661); m1 mean 0.721 (se 0.089), flat-prior prediction 0.722 (-0.0 se); mean 1/taubar 1.174
+% n_tau=30: grid sd V0 mean 0.2008 (se 0.0064), prediction 0.1945 (ratio 1.032), lifetime term alone 0.1826 (observed is 2.9 se above it), floor 0.0671 (ratio 2.993); m1 mean 0.539 (se 0.034), flat-prior prediction 0.569 (-0.9 se); mean 1/taubar 1.028
+% n_tau=100: grid sd V0 mean 0.1172 (se 0.0025), prediction 0.1204 (ratio 0.973), lifetime term alone 0.1000 (observed is 7.0 se above it), floor 0.0671 (ratio 1.747); m1 mean 0.441 (se 0.025), flat-prior prediction 0.520 (-3.2 se); mean 1/taubar 0.952
+% n_tau=300: grid sd V0 mean 0.0897 (se 0.0008), prediction 0.0885 (ratio 1.014), lifetime term alone 0.0577 (observed is 42.0 se above it), floor 0.0671 (ratio 1.338); m1 mean 0.507 (se 0.019), flat-prior prediction 0.507 (0.0 se); mean 1/taubar 1.020
+% n_tau=1000: grid sd V0 mean 0.0753 (se 0.0005), prediction 0.0742 (ratio 1.015), lifetime term alone 0.0316 (observed is 89.6 se above it), floor 0.0671 (ratio 1.122); m1 mean 0.468 (se 0.016), flat-prior prediction 0.502 (-2.2 se); mean 1/taubar 0.999
+% n_tau=10000: grid sd V0 mean 0.0678 (se 0.0006), prediction 0.0678 (ratio 1.000), lifetime term alone 0.0100 (observed is 100.3 se above it), floor 0.0671 (ratio 1.011); m1 mean 0.496 (se 0.013), flat-prior prediction 0.500 (-0.3 se); mean 1/taubar 1.001
+% n_tau=10: predicted rho -0.208, rho^2 = snapshot share of Var(V0) 0.043 (check 0.043), 1 - rho^2 = elasticity of Var(V0) in n_tau 0.957
+% n_tau=30: predicted rho -0.345, rho^2 = snapshot share of Var(V0) 0.119 (check 0.119), 1 - rho^2 = elasticity of Var(V0) in n_tau 0.881
+% n_tau=100: predicted rho -0.557, rho^2 = snapshot share of Var(V0) 0.310 (check 0.310), 1 - rho^2 = elasticity of Var(V0) in n_tau 0.690
+% n_tau=300: predicted rho -0.758, rho^2 = snapshot share of Var(V0) 0.574 (check 0.574), 1 - rho^2 = elasticity of Var(V0) in n_tau 0.426
+% n_tau=1000: predicted rho -0.905, rho^2 = snapshot share of Var(V0) 0.818 (check 0.818), 1 - rho^2 = elasticity of Var(V0) in n_tau 0.182
+% n_tau=10000: predicted rho -0.989, rho^2 = snapshot share of Var(V0) 0.978 (check 0.978), 1 - rho^2 = elasticity of Var(V0) in n_tau 0.022
+% |average grid rho - predicted rho| per n_tau: 10 0.051, 30 0.013, 100 0.021, 300 0.006, 1000 0.002, 10000 0.001
+% n100_m0: condition number of the grid covariance, median 2.9 (from the predicted covariance 2.2)
+% n1000_m0: condition number of the grid covariance, median 4.1 (from the predicted covariance 4.6)
+% n10000_m0: condition number of the grid covariance, median 44.8 (from the predicted covariance 46.3)
+% n1000_m10: condition number of the grid covariance, median 1.8 (from the predicted covariance 1.8)
+% n1000_m30: condition number of the grid covariance, median 2.7 (from the predicted covariance 2.6)
+% n1000_m100: condition number of the grid covariance, median 9.7 (from the predicted covariance 8.3)
+% n1000_m300: condition number of the grid covariance, median 24.9 (from the predicted covariance 24.5)
+% n1000_m1000: condition number of the grid covariance, median 84.1 (from the predicted covariance 81.4)
+% n1000_m10000: condition number of the grid covariance, median 743.9 (from the predicted covariance 812.9)
+% n100_m0: 90% intervals cover V0 in 20/20 (0 misses above), eps in 19/20
+% n1000_m0: 90% intervals cover V0 in 20/20 (0 misses above), eps in 16/20
+% n10000_m0: 90% intervals cover V0 in 20/20 (0 misses above), eps in 19/20
+% n1000_m10: 90% intervals cover V0 in 15/20 (4 misses above), eps in 18/20; V0/Lambda 5%, 95% quantiles: medians 0.204, 0.722, 2 data sets with 5% quantile < 0.05, grid error 2.6e-03
+% n1000_m30: 90% intervals cover V0 in 20/20 (0 misses above), eps in 18/20; V0/Lambda 5%, 95% quantiles: medians 0.267, 0.650, 0 data sets with 5% quantile < 0.05, grid error 6.5e-04
+% n1000_m100: 90% intervals cover V0 in 17/20 (0 misses above), eps in 18/20; V0/Lambda 5%, 95% quantiles: medians 0.292, 0.587, 0 data sets with 5% quantile < 0.05, grid error 3.8e-04
+% n1000_m300: 90% intervals cover V0 in 20/20 (0 misses above), eps in 18/20; V0/Lambda 5%, 95% quantiles: medians 0.367, 0.605, 0 data sets with 5% quantile < 0.05, grid error 6.8e-04
+% n1000_m1000: 90% intervals cover V0 in 18/20 (0 misses above), eps in 19/20; V0/Lambda 5%, 95% quantiles: medians 0.369, 0.597, 0 data sets with 5% quantile < 0.05, grid error 1.6e-03
+% n1000_m10000: 90% intervals cover V0 in 18/20 (1 misses above), eps in 18/20; V0/Lambda 5%, 95% quantiles: medians 0.386, 0.605, 0 data sets with 5% quantile < 0.05, grid error 2.0e-03
+% flat-prior 90% interval for Lambda, m=10: coverage 0.877, misses above 0.096, below 0.027
+% flat-prior 90% interval for Lambda, m=30: coverage 0.892, misses above 0.073, below 0.035
+% flat-prior 90% interval for Lambda, m=100: coverage 0.898, misses above 0.062, below 0.041
+% P(at most 15 of 20 | coverage 0.9) = 0.043
+% ---- RWMH against the grid (z = (RWMH - grid) / MCSE)
+% rwmh: pooled over ['n100_m0', 'n1000_m0', 'n10000_m0', 'n1000_m10', 'n1000_m30', 'n1000_m100', 'n1000_m300', 'n1000_m1000'] (all 20 data sets each, 160 data sets); excluded ['n1000_m10000']
+% rwmh moments, all data sets: 640 values, |z|>2: 40 (0.062), in [-2,2] 0.938, in [-3,3] 0.994, mean 0.020, sd 1.024, max |z| 3.37
+% rwmh moments, conditional on passing (158 data sets): 632 values, |z|>2: 40 (0.063), in [-2,2] 0.937, in [-3,3] 0.994, mean 0.020, sd 1.027, max |z| 3.37
+% rwmh quantiles, conditional on passing (158 data sets): 948 values, |z|>2: 53 (0.056), in [-2,2] 0.944, in [-3,3] 0.995, mean 0.014, sd 1.028, max |z| 3.14
+% rwmh quantiles, all data sets: 960 values, |z|>2: 53 (0.055), in [-2,2] 0.945, in [-3,3] 0.995, mean 0.014, sd 1.023, max |z| 3.14
+% rwmh quantiles against the 400 x 400 grid instead: |z|>2 in 52 of 960
+% rwmh largest |RWMH - grid| quantile / grid sd: 0.150 (first six settings 0.096)
+%   rwmh n100_m0: moments |z|<=2 in 75 of 80, quantiles |z|>2 in 5 of 120
+%   rwmh n1000_m0: moments |z|<=2 in 77 of 80, quantiles |z|>2 in 4 of 120
+%   rwmh n10000_m0: moments |z|<=2 in 74 of 80, quantiles |z|>2 in 9 of 120
+%   rwmh n1000_m10: moments |z|<=2 in 70 of 80, quantiles |z|>2 in 6 of 120
+%   rwmh n1000_m30: moments |z|<=2 in 76 of 80, quantiles |z|>2 in 10 of 120
+%   rwmh n1000_m100: moments |z|<=2 in 79 of 80, quantiles |z|>2 in 2 of 120
+%   rwmh n1000_m300: moments |z|<=2 in 72 of 80, quantiles |z|>2 in 11 of 120
+%   rwmh n1000_m1000: moments |z|<=2 in 77 of 80, quantiles |z|>2 in 6 of 120
+% rwmh excluded settings, moments (not used): 80 values, |z|>2: 1 (0.013), in [-2,2] 0.988, in [-3,3] 1.000, mean -0.247, sd 0.901, max |z| 2.29
+% pre: pooled over ['n100_m0', 'n1000_m0', 'n10000_m0', 'n1000_m1000'] (all 20 data sets each, 80 data sets); excluded ['n1000_m10000']
+% pre moments, all data sets: 320 values, |z|>2: 14 (0.044), in [-2,2] 0.956, in [-3,3] 1.000, mean 0.061, sd 1.010, max |z| 2.95
+% pre quantiles, all data sets: 480 values, |z|>2: 27 (0.056), in [-2,2] 0.944, in [-3,3] 0.994, mean 0.107, sd 1.035, max |z| 3.35
+% pre quantiles against the 400 x 400 grid instead: |z|>2 in 26 of 480
+% pre largest |RWMH - grid| quantile / grid sd: 0.077 (first six settings 0.077)
+%   pre n100_m0: moments |z|<=2 in 78 of 80, quantiles |z|>2 in 5 of 120
+%   pre n1000_m0: moments |z|<=2 in 73 of 80, quantiles |z|>2 in 9 of 120
+%   pre n10000_m0: moments |z|<=2 in 77 of 80, quantiles |z|>2 in 7 of 120
+%   pre n1000_m1000: moments |z|<=2 in 78 of 80, quantiles |z|>2 in 6 of 120
+% pre excluded settings, moments (not used): 80 values, |z|>2: 9 (0.113), in [-2,2] 0.887, in [-3,3] 0.988, mean 0.733, sd 4.409, max |z| 38.70
+%   MCSE check rwmh n100_m0: spread/MCSE medians in [0.92, 0.99], |z|>2 fraction 0.050
+%   MCSE check rwmh n1000_m0: spread/MCSE medians in [0.97, 1.08], |z|>2 fraction 0.055
+%   MCSE check rwmh n10000_m0: spread/MCSE medians in [0.87, 1.02], |z|>2 fraction 0.036
+%   MCSE check rwmh n1000_m10: spread/MCSE medians in [0.84, 1.11], |z|>2 fraction 0.044
+%   MCSE check rwmh n1000_m30: spread/MCSE medians in [0.90, 1.01], |z|>2 fraction 0.043
+%   MCSE check rwmh n1000_m100: spread/MCSE medians in [0.92, 1.09], |z|>2 fraction 0.048
+%   MCSE check rwmh n1000_m300: spread/MCSE medians in [0.90, 0.93], |z|>2 fraction 0.034
+%   MCSE check rwmh n1000_m1000: spread/MCSE medians in [0.89, 1.10], |z|>2 fraction 0.056
+% MCSE check, rwmh (10 repeats, settings ['n100_m0', 'n1000_m0', 'n10000_m0', 'n1000_m10', 'n1000_m30', 'n1000_m100', 'n1000_m300', 'n1000_m1000']): spread/MCSE medians in [0.84, 1.11]; |z|>2 fraction of 800 per setting: n100_m0 0.050, n1000_m0 0.055, n10000_m0 0.036, n1000_m10 0.044, n1000_m30 0.043, n1000_m100 0.048, n1000_m300 0.034, n1000_m1000 0.056
+%   MCSE check pre n100_m0: spread/MCSE medians in [0.87, 1.02], |z|>2 fraction 0.054
+%   MCSE check pre n1000_m0: spread/MCSE medians in [0.94, 1.00], |z|>2 fraction 0.045
+%   MCSE check pre n10000_m0: spread/MCSE medians in [0.94, 1.05], |z|>2 fraction 0.034
+%   MCSE check pre n1000_m1000: spread/MCSE medians in [0.90, 1.03], |z|>2 fraction 0.066
+% MCSE check, pre (10 repeats, settings ['n100_m0', 'n1000_m0', 'n10000_m0', 'n1000_m1000']): spread/MCSE medians in [0.87, 1.05]; |z|>2 fraction of 800 per setting: n100_m0 0.054, n1000_m0 0.045, n10000_m0 0.034, n1000_m1000 0.066
+% P(|N(0,1)| > 2) = 0.046, expected number outside [-2,2] of 80 values 3.6
